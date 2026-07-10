@@ -1,0 +1,25 @@
+name: gsrtc_etm
+description: GSRTC-style conductor ETM demo — ticketing, cash & simulated UPI QR.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  hive_flutter: ^1.1.0
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
